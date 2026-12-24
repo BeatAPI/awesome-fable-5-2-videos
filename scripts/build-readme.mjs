@@ -13,7 +13,7 @@ const API_EN = `https://beatapi.io/claude-fable-5-2-api?${UTM}`;
 const API_ZH = `https://beatapi.io/zh/claude-fable-5-2-api?${UTM}`;
 const PRICING_EN = `https://beatapi.io/pricing?${UTM}`;
 const PRICING_ZH = `https://beatapi.io/zh/pricing?${UTM}`;
-const DOCS_URL = 'https://docs.beatapi.io/quick-guide';
+const DOCS_URL = 'https://beatapi.io/docs/quick-guide';
 
 const CATEGORY_ORDER = [
   { id: 'Explainers', zh: '原理讲解' },

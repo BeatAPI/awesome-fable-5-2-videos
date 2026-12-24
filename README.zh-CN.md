@@ -8,7 +8,7 @@
 
 由 [BeatAPI](https://beatapi.io/zh/fable-5-2-videos?utm_source=github&utm_medium=readme&utm_campaign=awesome-fable-5-2-videos) 整理的 **32 个 Fable 5.2 真实 X 创作者视频、动画与交互作品**。
 
-**[网页视频画廊](https://beatapi.io/zh/fable-5-2-videos?utm_source=github&utm_medium=readme&utm_campaign=awesome-fable-5-2-videos)** · **[Claude Fable 5.2 API](https://beatapi.io/zh/claude-fable-5-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-fable-5-2-videos)** · **[价格方案](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-fable-5-2-videos)** · **[API 文档](https://docs.beatapi.io/quick-guide)** · **[English](./README.md)** · **[按用途浏览](./cases/README.md)**
+**[网页视频画廊](https://beatapi.io/zh/fable-5-2-videos?utm_source=github&utm_medium=readme&utm_campaign=awesome-fable-5-2-videos)** · **[Claude Fable 5.2 API](https://beatapi.io/zh/claude-fable-5-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-fable-5-2-videos)** · **[价格方案](https://beatapi.io/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-fable-5-2-videos)** · **[API 文档](https://beatapi.io/docs/quick-guide)** · **[English](./README.md)** · **[按用途浏览](./cases/README.md)**
 
 **分类导航：** [原理讲解 (5)](./cases/README.md#explainers) · [工作流演示 (1)](./cases/README.md#workflow-demonstrations) · [产品宣传片 (2)](./cases/README.md#launch-films) · [交互演示 (4)](./cases/README.md#interactive-demos) · [音乐视频 (1)](./cases/README.md#music-videos) · [视频剪辑 (1)](./cases/README.md#video-editing) · [动画短片 (6)](./cases/README.md#animation) · [3D 场景 (4)](./cases/README.md#3d-films) · [游戏演示 (6)](./cases/README.md#game-demos) · [动态图形 (2)](./cases/README.md#motion-graphics)
 
