@@ -1,6 +1,6 @@
 # Fable 5.2 videos by use case
 
-[All 32 videos](../README.md) · [Web Video Gallery](https://beatapi.io/fable-5-2-videos?utm_source=github&utm_medium=readme&utm_campaign=awesome-fable-5-2-videos) · [Claude Fable 5.2 API](https://beatapi.io/claude-fable-5-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-fable-5-2-videos) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-fable-5-2-videos)
+[All 32 videos](../README.md) · [Web Video Gallery](https://beatapi.io/fable-5-2-videos?utm_source=github&utm_medium=referral&utm_campaign=awesome-fable-5-2-videos) · [Claude Fable 5.2 API](https://beatapi.io/claude-fable-5-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-fable-5-2-videos) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-fable-5-2-videos)
 
 ## Explainers
 

@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const checkOnly = process.argv.includes('--check');
 
-const UTM = 'utm_source=github&utm_medium=readme&utm_campaign=awesome-fable-5-2-videos';
+const UTM = 'utm_source=github&utm_medium=referral&utm_campaign=awesome-fable-5-2-videos';
 const GALLERY_EN = `https://beatapi.io/fable-5-2-videos?${UTM}`;
 const GALLERY_ZH = `https://beatapi.io/zh/fable-5-2-videos?${UTM}`;
 const API_EN = `https://beatapi.io/claude-fable-5-2-api?${UTM}`;
